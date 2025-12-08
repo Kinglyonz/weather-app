@@ -1,8 +1,8 @@
-import WeatherApp from './components/WeatherApp'
+import PilatesApp from './components/PilatesApp'
 import './App.css'
 
 function App() {
-  return <WeatherApp />
+  return <PilatesApp />
 }
 
 export default App

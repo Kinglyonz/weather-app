@@ -1,7 +1,10 @@
 [build]
-  base = "weather-app"
+  base = "pilates-coaching"
   command = "npm run build"
-  publish = "dist"
+  publish = ".next"
+
+[functions]
+  node_bundler = "esbuild"
 
 [[redirects]]
   from = "/*"
